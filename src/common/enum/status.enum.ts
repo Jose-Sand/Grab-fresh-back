@@ -1,0 +1,6 @@
+export enum PackStatus {
+  PENDING = 'PENDING',
+  RESERVED = 'RESERVED',
+  CANCELED = 'CANCELED',
+  COMPLETED = 'COMPLETED',
+}
